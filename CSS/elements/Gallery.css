@@ -1,0 +1,72 @@
+#Gallery
+{
+    background-color: #fff;
+    width: 100%;
+    padding: 48px 0px ;
+}
+
+#Gallery .container 
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#Gallery .container .images
+{
+    width: 100%;
+    max-width: 1140px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr) ;
+    grid-template-rows: repeat(3, 300px) ;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: #241;
+}
+
+#Gallery .container .images [class^="cell"]
+{
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+}
+
+#Gallery .container .images .cell_1
+{
+    grid-row: span 2 ;
+    
+    background-image: url(../../images/g1-9345a8f7.jpg);
+    
+}
+
+#Gallery .container .images .cell_2
+{
+    background-image: url(../../images/g5-8ce27a04.jpg);
+}
+
+#Gallery .container .images .cell_3
+{
+    background-image: url(../../images/g4-9fc39936.jpg);
+}
+
+#Gallery .container .images .cell_4
+{
+    background-image: url(../../images/g6-64027e43.jpg);
+    grid-row: span 2 ;
+}
+
+#Gallery .container .images .cell_5
+{
+    background-image: url(../../images/g3-1f7cace9.jpg);
+}
+
+#Gallery .container .images .cell_6
+{
+    background-image: url(../../images/g2-9aae0bfa.jpg);
+}
+
+#Gallery .container .images .cell_7
+{
+    background-image: url(../../images/g7-9ead7675.jpg);
+}

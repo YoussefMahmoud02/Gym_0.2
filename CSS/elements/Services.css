@@ -1,0 +1,120 @@
+#Services
+{
+    background-color: var(--main_color);
+    color: #fff;
+    padding: 50px 0px;
+}
+
+#Services .container
+{
+    font-family: "Oswald" ;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#Services .container .box 
+{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    row-gap: 20px;
+}
+
+#Services .container .box .item
+{
+    display: flex;
+    flex-direction: row;
+}
+
+#Services .container .box .item:nth-of-type(2)
+{
+    flex-direction: row-reverse;
+}
+
+#Services .container .box .item .content 
+{
+    width: 66.66%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    row-gap: 16px;
+}
+
+#Services .container .box .item .content h3
+{
+    font-size: 1.75rem;
+    letter-spacing: 2px;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+#Services .container .box .item .content p
+{
+    color: #000;
+    font-family: "PT Sans" , sans-serif;
+    font-size: 1rem ;
+    font-weight: 400 ;
+    line-height: 1.5 ;
+}
+
+#Services .container .box .item .content button
+{
+    font-family: "PT Sans" , sans-serif;
+    background-color: #000;
+    border: 1px solid #000;
+    border-radius: 0;
+    color: #fff;
+    cursor: pointer;
+    font-size: 1rem;
+    padding: 6px 12px ;
+}
+
+
+#Services .container .box .item .icon
+{
+    width: 33.33%;
+    margin: 0px 12px ;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#Services .container .box .item .icon .shape
+{
+    width: 100px;
+    height: 100px;
+    background-color: #fff;
+    border: 1px solid #000;
+    border-radius: 50%;
+    color: var(--main_color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#Services .container .box .item .icon .shape i
+{
+    font-size: 40px;
+}
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

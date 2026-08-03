@@ -1,0 +1,65 @@
+header
+{
+    width: 100%;
+    height: 100vh;
+    background-image: url("../../images/b1-09d842f2.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+header .container
+{
+    color: #fff;
+}
+
+header .container .box
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    row-gap: 15px;
+    margin-top: 0;
+    margin-bottom: .5rem;
+    font-weight: 500;
+    line-height: 1.2;
+    letter-spacing: 2px;
+}
+
+header .container .box h2
+{
+    letter-spacing: 2px;
+    font-size: 45px;
+}
+
+header .container .box h4
+{
+    font-size: 40px;
+}
+
+header .container .box button
+{
+    font-family: "PT Sans", sans-serif;
+    font-weight: bold;
+    font-size: 16px;
+    padding: 10px 20px;
+    background-color: #000;
+    color: #fff;
+    border: 2px solid var(--main_color);
+    cursor: pointer;
+    margin: 20px 0px;
+}
+
+header .container .box button:active
+{
+    border: 2px solid #fff ;
+}   
+
+header .container .box button:focus
+{
+    background-color: transparent;
+}

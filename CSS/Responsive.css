@@ -1,0 +1,694 @@
+
+@media (max-width: 1300px) {
+
+    /* ===============================NAV=============================== */
+
+    nav
+    {
+        padding: 10px 28px;
+    }
+
+    nav .container_nav .logo
+    {
+        font-size: 12px;
+    }
+
+    nav .container_nav .links ul
+    {
+        background: rgba(40 , 40 , 40 , 0.95) ;
+        position: absolute;
+        bottom: -10px ;
+        left: 50%;
+        transform: translate( -50% , 100% );
+        width: 80%;
+        height: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        border-radius: 10px;
+        padding: 0px 30px;
+        column-gap: 0px;
+        row-gap: 20px;
+        transition-duration: 1s;
+        overflow: hidden;
+        font-weight: 600 ;
+    }
+    
+    nav .container_nav .burger 
+    {
+        width: 45px;
+        height: 35px;
+        background-color: transparent;
+        border: 1px solid #fff ;
+        border-radius: 5px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-evenly   
+    }
+
+    nav .container_nav .burger span
+    {
+        display: block;
+        width: 60%;
+        height: 2px;
+        background-color: #fff ;
+    }
+    
+    nav .container_nav .burger:focus+ul
+    {
+        height: 310px;
+        padding: 0px 30px;
+    } 
+
+    /* ===============================Header=============================== */
+
+    header .container .box h2
+    {
+        font-size: 30px;
+    }
+
+    header .container .box h4
+    {
+        font-size: 25px;
+    }
+
+    header .container .box button
+    {
+        font-size: 16px;
+        padding: 7px 15px;
+        margin: 20px 0px;
+    }
+   
+    /* ===============================About=============================== */
+   
+    #About
+    {
+        padding: 30px 0px;
+        margin: auto;
+    }
+   
+   #About .container
+    {
+        padding: 0px;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+    }
+
+    #About .container [class^="i"]
+    {
+        width: 100% ;
+    }
+   
+    #About .container .info h2
+    {
+        margin: auto;
+        margin-bottom: 20px;
+    }
+    
+    #About .container .info P
+    {
+        margin-bottom: 10px;
+        line-height: 1.4;
+    }
+    
+    #About .container .image .item 
+    {
+        width: 80%;
+    }
+    
+    /* ===============================Services=============================== */
+
+    #Services .container .item
+    {
+        width: 100%;
+        margin: auto;
+        display: flex;
+        flex-direction: row;
+    }
+    
+    #Services .container .box .item ,
+    #Services .container .box .item:nth-of-type(2)
+    {
+        flex-direction: column-reverse;
+        column-gap: 0px;
+        row-gap: 20px;
+    }
+   
+    #Services .container .box .item .content 
+    {
+        width: 100%;
+        align-items: flex-start;
+        justify-content: center;
+    }
+    
+    #Services .container .box .item .icon
+    {
+        width: 100%;
+        align-items: center;
+        justify-content: center;
+        margin: 0px;
+    }
+    
+    #Services .container .box .item .icon .shape
+    {
+        width: 85px;
+        height: 85px;
+    }
+    
+    /* ===============================Clients=============================== */
+
+    #Clients .container .content
+    {
+        flex-direction: column;
+    }
+    
+    #Clients .container .content .item
+    {
+        width: 100%;
+        line-height: 1.5;
+        padding: 0px;
+        margin-bottom: 40px;
+    }
+
+    #Clients .container .content .item p
+    {
+        width: 100%;
+        font-size: 14px;
+    }
+    
+    /* ===============================Trainers=============================== */
+    
+    #Trainers
+    {
+        padding: 24px 0px;
+    }
+
+    #Trainers .container .box
+    {
+        width: 320px;
+    }
+
+    #Trainers .container .box .members
+    {
+        width: 100%;
+        flex-direction: column;
+    }
+    
+    #Trainers .container .box .members .card
+    {
+        width: 100%;
+        padding: 0px 1.5rem;
+        margin-bottom: 50px;
+
+    }
+    
+    /* ===============================Gallery=============================== */
+    
+    #Gallery .container .images
+    {
+        grid-template-columns: repeat(1, 1fr);
+        grid-template-rows: repeat(9, 300px);
+        width: 60%;
+        min-width: 280px;
+        margin: auto;
+    }
+    
+    /* ===============================Contact=============================== */
+    
+    #Contact .container .content
+    {
+        flex-direction: column;
+        row-gap: 24px;
+    }
+    
+    #Contact .container .content .item
+    {
+        width: 100%;
+    }
+
+    #Contact .container form
+    {
+        width: 100%;
+        /* max-width: 400px; */
+        margin: auto;
+    }
+    
+    #Contact .container form .data
+    {
+        flex-direction: column;
+        row-gap: 15px;
+    }
+    
+    #Contact .container form .data input ,
+    #Contact .container form textarea
+    {
+        width: 100%;
+        /* max-width: 380px; */
+    }
+    
+    /* ===============================Footer=============================== */
+    
+    footer
+    {
+        padding: 20px 0px;
+    }
+
+    footer .container .content
+    {
+        flex-direction: column;
+        row-gap: 20px;
+    }
+
+    footer .container .content [class$="s"]
+    {
+        width: 100%;
+    }
+
+    footer .container .content .posts .images
+    {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        row-gap: 7px;
+    }
+    
+    footer .container .content .posts .images .photo
+    {
+        width: 100%;
+        height: fit-content;
+    }
+
+    footer .container .content .times .item
+    { 
+        margin: auto;
+    }
+
+    footer hr
+    {
+        margin: 30px 0px;
+    }
+
+    footer .copy_right p
+    {
+        padding: 0px 20px;
+    }
+}
+
+@media (min-width: 371px) and (max-width: 1300px) {
+    
+    /* ===============================NAV=============================== */
+
+    nav .container_nav .logo
+    {
+        font-size: 14px;
+    }
+
+    nav .container_nav .burger 
+    {
+        width: 50px;
+        height: 40px;
+    }
+
+    /* ===============================Header=============================== */
+
+    header .container .box h2
+    {
+        font-size: 40px;
+    }
+
+    header .container .box h4
+    {
+        font-size: 35px;
+    }
+
+    header .container .box button
+    {
+        font-size: 16px;
+        padding: 10px 20px;
+    }
+
+    /* ===============================Services=============================== */
+
+    #Clients .container .content .item
+    {
+        width: 350px;
+        margin: auto;
+    }
+
+    #Clients .container .content .item p
+    {
+        font-size: 1rem;
+    }
+
+    /* ===============================Trainers=============================== */
+
+    #Trainers .container .box .members
+    {
+        margin: auto;
+    }
+
+    #Trainers .container .box .members .card
+    {
+        max-width: 320px;
+    }
+}
+
+@media (min-width: 577px) and (max-width: 1300px) {
+
+    /* ===============================NAV=============================== */
+
+    nav .container_nav .logo
+    {
+        font-size: 20px;
+    }
+
+    /* ===============================Header=============================== */
+
+    header .container .box h2
+    {
+        font-size: 45px;
+    }
+
+    header .container .box h4
+    {
+        font-size: 40px;
+    }
+
+    header .container .box button
+    {
+        padding: 10px 20px;
+        font-size: 16px;
+    }
+
+    /* ===============================About=============================== */
+
+    #About .container .image 
+    {
+        margin: auto;
+    }
+    
+    /* ===============================Services=============================== */
+
+    #Services .container .box .item .icon .shape
+    {
+        width: 90px;
+        height: 90px;
+    }
+
+    /* ===============================Clients=============================== */
+
+    #Clients .container .content .item p
+    {
+        font-size: 1rem;
+    }
+
+    /* ===============================Footer=============================== */
+
+    footer .container .content .posts .images
+    {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr) ;
+        grid-template-rows: repeat(3, 1fr) ;    
+    }
+
+    footer .container .content .posts .images .photo
+    {
+        width: 100%;
+        height: fit-content;
+        padding: 3px;
+        overflow: hidden;   
+    } 
+}
+
+@media (min-width: 769px) and (max-width: 1300px) {
+
+    /* ===============================About=============================== */
+    
+    #About .container 
+    {
+        flex-direction: row;
+    }
+    
+    #About .container [class^="i"]
+    {
+        width: 50% ;
+    }
+    
+    #About .container .info h2
+    {
+        margin: 0;
+    }
+
+    /* ===============================Services=============================== */
+
+    #Services .container .box .item
+    {
+        width: 100%;
+        margin: auto;
+        display: flex;
+        flex-direction: row;
+    }
+
+    #Services .container .box .item:nth-of-type(2)
+    {
+        width: 100%;
+        flex-direction: row-reverse;
+    }
+        
+    #Services .container .box .item .content 
+    {
+        width: 66.66%;
+    }
+
+    #Services .container .box .item .icon
+    {
+        width: 33.33%;
+    }
+
+    /* ===============================Clients=============================== */
+
+    #Clients .container .content 
+    {
+        flex-direction: row;
+    }
+
+    #Clients .container .content .item
+    {
+        width: initial ;
+        padding: 0px 12px ;
+    }
+
+    #Clients .container .content .item p
+    {
+        font-size: 1rem;
+    }
+
+    /* ===============================Trainers=============================== */
+    
+    #Trainers .container .box
+    {
+        width: 100%;
+    }
+
+    #Trainers .container .box .members
+    {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+    
+    #Trainers .container .box .members .card
+    {
+        width: 50%;
+    }
+
+    /* ===============================Gallery=============================== */
+
+    #Gallery .container .images
+    {
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: repeat(3, 300px);
+        width: 100%;
+    }
+
+    /* ===============================Contact=============================== */
+    
+    #Contact .container .content
+    {
+        flex-direction: row;
+    }
+
+    #Contact .container .content .item
+    {
+        width: 33.33%;
+    }
+
+    #Contact .container form .data
+    {
+        flex-direction: row;
+    }
+    
+    #Contact .container form ,
+    #Contact .container form textarea
+    {
+        max-width: 100%;
+        width: 100% ;
+    }
+
+    /* ===============================Footer=============================== */
+
+    footer .container .content
+    {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        align-items: center;
+        position: relative;
+    }
+
+    footer .container .content [class*="i"]
+    {
+        width: 50%;
+    }
+
+    footer .container .content .posts
+    {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    
+    footer .container .content .posts .images
+    { 
+        width: 80%;
+    }
+
+    footer .container .content .times
+    {
+        position: absolute;
+        top: 0;
+        right: 0;
+    }
+
+}
+
+@media (min-width: 992px) and (max-width: 1300px) {
+
+    /* ===============================NAV=============================== */
+    
+    nav
+    {
+        position: absolute;
+    }
+   
+    nav .container_nav
+    {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    nav .container_nav .burger
+    {
+        display: none;
+    }
+
+    nav .container_nav .links ul
+    {
+        width: 100%;
+        height: 50px;
+        background: transparent;
+        list-style: none;
+        margin-top: 10px;
+        
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        row-gap: 0px;
+        column-gap: 15px;
+
+        position: relative;
+        left: 25px;
+        right: 0;
+
+        transform: translate(0%);
+        transition-duration: 0s;
+    }
+
+    nav .container_nav .links ul li a
+    {
+        text-transform: uppercase;
+        text-decoration: none;
+        color: #fff;
+        font-family: "PT Sans", sans-serif;
+        letter-spacing: 1.5px;
+        font-size: 16px;
+        font-weight: 600 ;
+        position: relative;
+    }
+
+    nav .container_nav .links ul li a::after
+    {
+        content: "";
+        display: block;
+        width: 100%;
+        height: 2px;
+        background-color: var(--main_color) ;
+        position: absolute;
+        bottom: -5px;
+        left: 0 ;  
+        transform: rotateX(-50%);
+        transition-duration: 0.5s;
+        opacity: 0;
+    }
+
+    nav .container_nav .links ul li.active a::after ,
+    nav .container_nav .links ul li:hover a::after 
+    {
+        opacity: 1;
+        left: 0 ;
+    }
+
+    /* ===============================Clients=============================== */
+
+    #Clients .container .content .item p
+    {
+        width: 80%;
+        font-size: 18px;
+    }
+
+    /* ===============================Trainers=============================== */
+
+    #Trainers .container .box .members .card
+    {
+        width: 22%;
+        padding: 0px;
+    }
+
+    /* ===============================Footer=============================== */
+
+    footer .container .content
+    {
+        flex-direction: row;
+        flex-wrap: nowrap;
+    }
+    
+    footer .container .content [class$="s"]
+    {
+        width: 33.33%;
+    }
+    
+    footer .container .content .times
+    {
+        position: relative;
+        width: 33.33%;
+    }
+   
+}
